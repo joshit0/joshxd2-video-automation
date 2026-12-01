@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Joshxd2.0 Video Automation: herramienta de Joshxto Games para preparar y enviar videos a TikTok mediante n8n y la API oficial." />
+  <title>Joshxd2.0 Video Automation - Joshxto Games</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --panel: #191c26;
+      --panel-2: #222634;
+      --text: #f2f4f8;
+      --muted: #aab1c2;
+      --accent: #6d8cff;
+      --accent-2: #25d0a4;
+      --border: #303548;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--accent); }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 17, 23, 0.9);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+      flex-wrap: wrap;
+    }
+    .brand { font-weight: bold; font-size: 18px; color: var(--text); text-decoration: none; }
+    .brand span { color: var(--accent); }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
+    nav a:hover { color: var(--text); }
+    .hero { padding: 84px 0 64px; }
+    .eyebrow {
+      display: inline-block;
+      color: var(--accent-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.15; margin: 0 0 18px; }
+    h2 { font-size: 26px; margin: 0 0 20px; }
+    h3 { font-size: 17px; margin: 0 0 8px; }
+    .lead { color: var(--muted); font-size: 18px; max-width: 690px; margin: 0 0 30px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-secondary { border: 1px solid var(--border); color: var(--text); background: var(--panel); }
+    section { padding: 48px 0; border-top: 1px solid var(--border); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+    .card p { color: var(--muted); margin: 0; font-size: 15px; }
+    .card .num { color: var(--accent); font-weight: bold; font-size: 13px; }
+    .note {
+      background: var(--panel-2);
+      border-left: 3px solid var(--accent-2);
+      border-radius: 8px;
+      padding: 18px 22px;
+      color: var(--muted);
+      margin-top: 26px;
+    }
+    .note strong { color: var(--text); }
+    .links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .link-card {
+      flex: 1 1 280px;
+      display: block;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .link-card:hover { border-color: var(--accent); }
+    .link-card p { color: var(--muted); margin: 6px 0 0; font-size: 14px; }
+    footer { border-top: 1px solid var(--border); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+    footer .nav { padding: 0 0 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Joshxd<span>2.0</span> Video Automation</a>
+      <nav>
+        <a href="#que-es">Qué es</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#documentos">Documentos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <span class="eyebrow">Por Joshxto Games</span>
+      <h1>Automatiza el envío de tus videos a TikTok</h1>
+      <p class="lead">Joshxd2.0 Video Automation es una herramienta pensada para preparar, organizar y enviar videos a TikTok mediante flujos de n8n y la API oficial de la plataforma, con el contenido siempre bajo tu control.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="tiktok-terms.html">Ver términos y condiciones</a>
+        <a class="btn btn-secondary" href="tiktok-privacy.html">Ver política de privacidad</a>
+      </div>
+      <div class="note">
+        <strong>Transparencia:</strong> este repositorio contiene la documentación legal y de presentación del servicio. Publicar estas páginas no implica que el servicio esté disponible públicamente ni que TikTok haya aprobado permisos o funciones concretas.
+      </div>
+    </div>
+
+    <section id="que-es">
+      <div class="wrap">
+        <h2>Qué es</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Integración con n8n</h3>
+            <p>Los flujos de automatización organizan el contenido y preparan cada envío según tu configuración.</p>
+          </div>
+          <div class="card">
+            <h3>Conexión segura con TikTok</h3>
+            <p>La autorización de la cuenta se realiza mediante TikTok Login Kit y el flujo OAuth correspondiente, con permisos que tú decides conceder.</p>
+          </div>
+          <div class="card">
+            <h3>Borradores revisables</h3>
+            <p>Cuando la integración y los permisos lo permiten, los videos pueden enviarse como borradores para revisarlos antes de publicar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona">
+      <div class="wrap">
+        <h2>Cómo funciona</h2>
+        <div class="grid">
+          <div class="card">
+            <span class="num">01</span>
+            <h3>Conecta tu cuenta</h3>
+            <p>Autoriza el acceso desde el flujo de TikTok Login Kit y revisa los permisos solicitados.</p>
+          </div>
+          <div class="card">
+            <span class="num">02</span>
+            <h3>Prepara el contenido</h3>
+            <p>Elige el video, el título, la descripción y los hashtags que deseas enviar.</p>
+          </div>
+          <div class="card">
+            <span class="num">03</span>
+            <h3>Envía y revisa</h3>
+            <p>El flujo envía el video a TikTok y, si está disponible, lo deja como borrador para tu revisión.</p>
+          </div>
+        </div>
+        <div class="note">
+          Las funciones disponibles dependen de la configuración real, de los permisos que TikTok conceda y de las condiciones aplicables a cada cuenta. Puedes revocar los permisos cuando quieras desde tu cuenta de TikTok.
+        </div>
+      </div>
+    </section>
+
+    <section id="documentos">
+      <div class="wrap">
+        <h2>Documentos</h2>
+        <div class="links">
+          <a class="link-card" href="tiktok-terms.html">
+            <h3>Términos y Condiciones</h3>
+            <p>Normas de uso, responsabilidades y condiciones del servicio.</p>
+          </a>
+          <a class="link-card" href="tiktok-privacy.html">
+            <h3>Política de Privacidad</h3>
+            <p>Qué datos pueden procesarse, con qué finalidad y tus derechos.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="wrap">
+        <h2>Contacto</h2>
+        <p>Para cualquier consulta sobre el servicio o sus documentos legales, escríbenos a <a href="mailto:joshxtogames@gmail.com">joshxtogames@gmail.com</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap nav">
+      <span>Joshxd2.0 Video Automation · Joshxto Games</span>
+      <nav>
+        <a href="tiktok-terms.html">Términos</a>
+        <a href="tiktok-privacy.html">Privacidad</a>
+        <a href="https://github.com/joshit0/joshxd2-video-automation">Repositorio</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
